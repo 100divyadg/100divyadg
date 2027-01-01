@@ -81,4 +81,4 @@ Software engineering, data, AI and analyst roles across Ireland, including reloc
 
 **Location:** Dublin, Ireland  
 **LinkedIn:** [linkedin.com/in/divyadharshinig](https://www.linkedin.com/in/divyadharshinig/)  
-**Email:** divyagb2004@gmail.com
+**Email:** divyadg2501@gmail.com
